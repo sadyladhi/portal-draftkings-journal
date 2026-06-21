@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DraftKings — 产品说明与场景指南</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #f2f4f7;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 2rem 1.2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* hero 区 */
+        .hero {
+            padding: 3rem 0 2rem 0;
+            border-bottom: 1px solid #dce1e8;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #0f172a;
+            margin-bottom: 0.6rem;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: #475569;
+            max-width: 750px;
+        }
+
+        .hero span.tag {
+            display: inline-block;
+            background: #e2e8f0;
+            padding: 0.1rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #334155;
+            margin-top: 0.6rem;
+        }
+
+        /* 卡片通用设计：浅灰背景、细边框、柔和阴影 */
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.8rem;
+            margin: 2.5rem 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 1.8rem 1.8rem 2rem 1.8rem;
+            border: 1px solid #e6eaef;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02), 0 1px 3px rgba(0,0,0,0.03);
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 20px rgba(0,0,0,0.04), 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .card h2 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: #0f172a;
+            margin-bottom: 0.8rem;
+            border-left: 4px solid #94a3b8;
+            padding-left: 0.75rem;
+        }
+
+        .card h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #1e293b;
+            margin-top: 1.2rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .card p, .card li {
+            color: #334155;
+            font-size: 0.98rem;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card li {
+            padding: 0.25rem 0 0.25rem 1.4rem;
+            position: relative;
+        }
+
+        .card li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #64748b;
+        }
+
+        /* 内联链接样式 */
+        .inline-link {
+            color: #1e3a5f;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #b7c4d4;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .inline-link:hover {
+            border-bottom-color: #0f172a;
+            color: #0f172a;
+        }
+
+        /* 提示卡片（带底色） */
+        .notice-card {
+            background: #f9fafb;
+            border: 1px solid #dde3ea;
+            border-radius: 16px;
+            padding: 1.6rem 1.8rem;
+            margin: 2.5rem 0;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.01);
+        }
+
+        .notice-card p {
+            font-size: 0.98rem;
+            color: #3b4a5c;
+        }
+
+        .notice-card strong {
+            color: #0f172a;
+            font-weight: 500;
+        }
+
+        /* FAQ 精简区 */
+        .faq-item {
+            padding: 0.9rem 0;
+            border-bottom: 1px solid #edf0f5;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-q {
+            font-weight: 500;
+            color: #0f172a;
+            margin-bottom: 0.2rem;
+        }
+
+        .faq-a {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+
+        /* 响应式 */
+        @media (min-width: 700px) {
+            .card-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+        }
+
+        @media (min-width: 1000px) {
+            body {
+                padding: 3.5rem 3rem;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .card-grid {
+                gap: 2.2rem;
+            }
+        }
+
+        /* 简单分隔 */
+        .divider-soft {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #d4dbe3, transparent);
+            margin: 2rem 0;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #62748a;
+            text-align: center;
+            border-top: 1px solid #e2e7ed;
+            padding-top: 1.8rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- hero -->
+    <div class="hero">
+        <h1>产品摘要 · DraftKings</h1>
+        <p>这是一篇面向新用户的说明页，帮助你快速判断 <a href="https://portal-draftkings.com" class="inline-link">draftkings</a> 平台的核心用途与适用场景，避免信息过载。</p>
+        <span class="tag">知识型概述  ·  基于公开信息整理</span>
+    </div>
+
+    <!-- 介绍 + 亮点 卡片网格 -->
+    <div class="card-grid">
+
+        <!-- 第一张卡：平台定位 -->
+        <div class="card">
+            <h2>平台定位</h2>
+            <p><strong>DraftKings</strong> 主要面向体育赛事与游戏化的数字参与场景。用户可在平台上浏览赛事数据、参与预测类活动，并管理个人账户与偏好设置。平台强调实时性与交互感，但本身不提供金融或投资建议。</p>
+            <p>如果你希望快速了解赛程、阵容信息以及竞技类游戏的基本规则，<a href="https://portal-draftkings.com" class="inline-link">draftkings</a> 的入口页面提供了清晰的分区导航。</p>
+        </div>
+
+        <!-- 第二张卡：核心亮点 -->
+        <div class="card">
+            <h2>功能亮点</h2>
+            <ul>
+                <li><strong>赛事覆盖广</strong> —— 支持主流联赛与杯赛，数据更新频率高。</li>
+                <li><strong>个性化面板</strong> —— 可自定关注列表、通知偏好，减少无关信息干扰。</li>
+                <li><strong>轻量级互动</strong> —— 内置积分预测与排名追踪，不涉及真实货币交易。</li>
+                <li><strong>多端适配</strong> —— 响应式设计，移动端与桌面端体验一致。</li>
+            </ul>
+        </div>
+
+        <!-- 第三张卡：使用建议（横向跨越） 利用 grid 布局自动跨列，但用简单方式占两列？由于 grid 常规两列，为了让卡片更宽，可以用 grid 跨列。 在移动端保持单列。 -->
+        <div class="card" style="grid-column: 1 / -1;">
+            <h2>使用建议 &amp; 应用场景</h2>
+            <p>新用户可先通过 <a href="https://portal-draftkings.com" class="inline-link">draftkings</a> 的引导流程完成账户创建，并浏览“热门赛事”板块以熟悉界面逻辑。以下场景可能适合你：</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 0.8rem;">
+                <div style="flex: 1 1 180px; background: #f6f8fb; padding: 1rem; border-radius: 14px;">
+                    <strong>📊 赛前研究</strong>
+                    <p style="margin-top: 0.3rem; font-size: 0.95rem;">查阅球队近况、对战记录，辅助你做出更理性的判断。</p>
+                </div>
+                <div style="flex: 1 1 180px; background: #f6f8fb; padding: 1rem; border-radius: 14px;">
+                    <strong>📱 实时追踪</strong>
+                    <p style="margin-top: 0.3rem; font-size: 0.95rem;">在比赛进行时查看动态数据变化，适合观赛辅助。</p>
+                </div>
+                <div style="flex: 1 1 180px; background: #f6f8fb; padding: 1rem; border-radius: 14px;">
+                    <strong>🧩 策略模拟</strong>
+                    <p style="margin-top: 0.3rem; font-size: 0.95rem;">利用平台的预测工具进行假设性推演，不产生实际结果。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 可信但克制的说明卡片 -->
+    <div class="notice-card">
+        <p><strong>📌 访问说明</strong><br>
+        本页面仅为产品介绍，不构成任何形式的诱导或承诺。<a href="https://portal-draftkings.com" class="inline-link">draftkings</a> 是一个独立的数字服务平台，用户在使用前应自行了解当地相关法律法规。平台所展示的数据、排名及预测内容仅供娱乐参考，不保证准确性或时效性。请根据个人判断合理使用，远离过度沉迷。</p>
+        <p style="margin-top: 0.8rem;">—— 本文档基于公开内容整理，更新于 2025 年。</p>
+    </div>
+
+    <!-- FAQ 摘要（区别于标准问答，更偏向概念澄清） -->
+    <div style="margin: 2rem 0 1rem 0;">
+        <h2 style="font-size: 1.3rem; font-weight: 500; color: #0f172a; margin-bottom: 0.6rem;">常见概念澄清</h2>
+        <div class="faq-item">
+            <div class="faq-q">DraftKings 和传统体育数据平台有何不同？</div>
+            <div class="faq-a">DraftKings 更侧重互动式体验与个性化预测，而非纯粹的新闻资讯。用户可基于实时数据参与模拟竞赛，但平台不涉及真实货币交易或博彩。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">是否需要付费才能使用基础功能？</div>
+            <div class="faq-a">平台提供免费账户用于浏览赛事、查看基础数据及参与部分互动。高级分析或扩展功能可能需订阅，具体请参阅官网说明。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">如何确保数据来源可靠？</div>
+            <div class="faq-a">DraftKings 与多家数据供应商合作，但任何实时数据均存在延迟或误差可能。建议用户多方验证重要信息。</div>
+        </div>
+    </div>
+
+    <div class="divider-soft"></div>
+
+    <!-- 页脚区域自然再次出现draftkings链接（但注意不要重复出现相同句子；这里用不同句式） -->
+    <div class="footer-note">
+        产品概述仅代表当前阶段的理解，更完整的信息请直接访问 <a href="https://portal-draftkings.com" class="inline-link">draftkings</a> 官方站点。
+    </div>
+
+</div>
+</body>
+</html>
